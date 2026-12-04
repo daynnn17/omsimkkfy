@@ -1,0 +1,46 @@
+public class SimpleCalculatorV2 {
+    //1.Create a void method with no parameter
+    public void greeter()
+    {
+        System.out.println("Hello!!! Good Morning");
+        System.out.println("How are you today?");
+    }
+    //2. void method with parameters
+        public void greeter(String pangalan, int age)
+    {
+        System.out.println("Hello!!! Good Morning " + pangalan);
+        System.out.println("How are you today?");
+        System.out.println("You are " + age + " years old");
+    }
+    //3. Value Returning method with no parameter
+      public String greeter1()
+    {
+        String fname ="Dayn Magtanggol";
+        return fname;
+    }
+    //4. Value returning method with parameter
+    public int addTwoNumbers(int n1, int n2)
+    {
+        int sum = n1 + n2;
+        return sum;
+    }
+ 
+ 
+    //test or invoked the udm created
+    public void main(String[] args) {
+        //call to method greeter
+       
+      //  greeter();
+        // greeter();
+       
+        //call to method greeter with parameter
+        greeter();
+        greeter("Ashram", 18);
+ 
+        //call to returning method
+      System.out.println("Call to Greeter1 " + greeter1());
+ 
+      //call to returning method with parameter
+      System.out.println(addTwoNumbers(30,40));
+    }
+}
