@@ -13,7 +13,9 @@ I enjoy learning new things, solving problems and improve my coding skills. I'm 
 - Online Games 
 
 ---
-
-## 💻 My Projects  
-
 ### 🧪 MIDTERM 
+
+| Lab Task 01 | Description | [View](https://github.com/daynnn17/omsimkkfy/blob/main/Midterm%20tasks/LABTASK1.pdf) |
+| Lab Task 02 | Description | [View](https://github.com/daynnn17/omsimkkfy/blob/main/Midterm%20tasks/LABTASK2%20(1).pdf) |
+| Lab Task 03 | Description | [View](https://github.com/daynnn17/omsimkkfy/blob/main/Midterm%20tasks/LAB%20TASK%203.pdf) |
+
