@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="banner.png" width="100%" />
+
+</div>
+
 # omsimkkfy
 Hello! I'm Dayn ... 😃
   </p>
